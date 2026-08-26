@@ -5,6 +5,7 @@ import { createRouter, createWebHistory } from 'vue-router'
 import { routes } from 'vue-router/auto-routes'
 import App from './App.vue'
 import { i18n } from './i18n'
+import { installMobileRedirectGuard } from './router/guards'
 import './styles/main.css'
 import 'virtual:uno.css'
 
@@ -12,6 +13,8 @@ const router = createRouter({
   history: createWebHistory(),
   routes,
 })
+
+installMobileRedirectGuard(router)
 
 const app = createApp(App)
 
