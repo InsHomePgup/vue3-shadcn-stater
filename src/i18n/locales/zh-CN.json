@@ -6,7 +6,6 @@
     "home": "首页",
     "components": "组件",
     "counter": "计数器",
-    "query": "数据请求",
     "settings": "设置"
   },
   "theme": {
@@ -20,7 +19,7 @@
   },
   "home": {
     "title": "Vue 3 + shadcn-vue 脚手架",
-    "subtitle": "内置深色模式、可配置国际化、独立的移动端路由子树,以及覆盖每个核心依赖的演示页面。",
+    "subtitle": "内置深色模式、可配置国际化、独立的移动端路由子树,以及 shadcn-vue 演示页面。",
     "viewMobile": "查看移动端体验",
     "features": {
       "theme": {
@@ -39,10 +38,6 @@
         "title": "Pinia 状态管理",
         "description": "一个精简的计数器 store,演示 state、getter 和 action。"
       },
-      "query": {
-        "title": "TanStack Query",
-        "description": "异步数据请求,包含加载中、错误和重新请求状态。"
-      },
       "components": {
         "title": "shadcn-vue 组件",
         "description": "展示脚手架中已安装的 UI 基础组件。"
@@ -57,14 +52,6 @@
     "increment": "增加",
     "decrement": "减少",
     "reset": "重置"
-  },
-  "query": {
-    "title": "数据请求",
-    "description": "使用 @tanstack/vue-query 请求一个模拟的异步接口。",
-    "loading": "加载中…",
-    "error": "加载失败。",
-    "retry": "重试",
-    "refetch": "重新请求"
   },
   "settings": {
     "title": "设置",
@@ -108,9 +95,7 @@
       "subtitle": "该路由子树完全位于 /m 下,与桌面端页面独立开发。"
     },
     "feed": {
-      "title": "动态",
-      "counterTab": "计数器",
-      "queryTab": "数据请求"
+      "title": "动态"
     }
   }
 }

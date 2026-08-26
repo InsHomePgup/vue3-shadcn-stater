@@ -14,7 +14,6 @@ const features = computed(() => [
   { key: 'i18n', to: '/settings' },
   { key: 'mobile', to: '/m' },
   { key: 'store', to: '/counter' },
-  { key: 'query', to: '/query' },
   { key: 'components', to: '/components' },
 ].map(f => ({
   ...f,

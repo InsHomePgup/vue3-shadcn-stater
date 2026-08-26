@@ -6,7 +6,6 @@
     "home": "Home",
     "components": "Components",
     "counter": "Counter",
-    "query": "Query",
     "settings": "Settings"
   },
   "theme": {
@@ -20,7 +19,7 @@
   },
   "home": {
     "title": "Vue 3 + shadcn-vue Starter",
-    "subtitle": "A batteries-included scaffold with dark mode, configurable i18n, an independent mobile route tree, and demo pages for every core dependency.",
+    "subtitle": "A batteries-included scaffold with dark mode, configurable i18n, an independent mobile route tree, and shadcn-vue demo pages.",
     "viewMobile": "View mobile experience",
     "features": {
       "theme": {
@@ -39,10 +38,6 @@
         "title": "Pinia store",
         "description": "A minimal counter store demonstrating state, getters and actions."
       },
-      "query": {
-        "title": "TanStack Query",
-        "description": "Async data fetching with loading, error and refetch states."
-      },
       "components": {
         "title": "shadcn-vue components",
         "description": "A kitchen sink of the UI primitives installed in this scaffold."
@@ -57,14 +52,6 @@
     "increment": "Increment",
     "decrement": "Decrement",
     "reset": "Reset"
-  },
-  "query": {
-    "title": "Query",
-    "description": "@tanstack/vue-query fetching a mocked async endpoint.",
-    "loading": "Loading posts…",
-    "error": "Failed to load posts.",
-    "retry": "Retry",
-    "refetch": "Refetch"
   },
   "settings": {
     "title": "Settings",
@@ -108,9 +95,7 @@
       "subtitle": "This route tree lives entirely under /m and is developed independently from the desktop pages."
     },
     "feed": {
-      "title": "Feed",
-      "counterTab": "Counter",
-      "queryTab": "Query"
+      "title": "Feed"
     }
   }
 }

@@ -10,7 +10,6 @@ const links = computed(() => [
   { to: '/', label: t('nav.home') },
   { to: '/components', label: t('nav.components') },
   { to: '/counter', label: t('nav.counter') },
-  { to: '/query', label: t('nav.query') },
   { to: '/settings', label: t('nav.settings') },
 ])
 
