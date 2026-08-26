@@ -1,0 +1,9 @@
+openapi: 3.0.3
+info:
+  title: Placeholder API
+  version: 0.0.0
+  description: >
+    Replace this file with your real OpenAPI/Swagger spec (or point
+    orval.config.ts's `input.target` at a remote URL), then run
+    `pnpm api:gen` to generate the typed client into src/api/generated.
+paths: {}
