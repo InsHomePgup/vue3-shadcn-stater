@@ -1,0 +1,116 @@
+{
+  "app": {
+    "name": "Vue3 Shadcn 脚手架"
+  },
+  "nav": {
+    "home": "首页",
+    "components": "组件",
+    "counter": "计数器",
+    "query": "数据请求",
+    "settings": "设置"
+  },
+  "theme": {
+    "toggle": "切换主题",
+    "light": "浅色",
+    "dark": "深色",
+    "system": "跟随系统"
+  },
+  "locale": {
+    "switch": "切换语言"
+  },
+  "home": {
+    "title": "Vue 3 + shadcn-vue 脚手架",
+    "subtitle": "内置深色模式、可配置国际化、独立的移动端路由子树,以及覆盖每个核心依赖的演示页面。",
+    "viewMobile": "查看移动端体验",
+    "features": {
+      "theme": {
+        "title": "深色 / 浅色模式",
+        "description": "基于 VueUse useColorMode 的 class 主题方案,与 shadcn 的 CSS 变量同步。"
+      },
+      "i18n": {
+        "title": "可配置国际化",
+        "description": "一个开关即可将整站固定为单一语言,或启用语言切换器。"
+      },
+      "mobile": {
+        "title": "独立的移动端路由",
+        "description": "独立的 /m 路由子树,拥有自己的布局,并根据设备自动选择。"
+      },
+      "store": {
+        "title": "Pinia 状态管理",
+        "description": "一个精简的计数器 store,演示 state、getter 和 action。"
+      },
+      "query": {
+        "title": "TanStack Query",
+        "description": "异步数据请求,包含加载中、错误和重新请求状态。"
+      },
+      "components": {
+        "title": "shadcn-vue 组件",
+        "description": "展示脚手架中已安装的 UI 基础组件。"
+      }
+    }
+  },
+  "counter": {
+    "title": "计数器",
+    "description": "一个精简的 Pinia store —— state、computed getter 与 action。",
+    "count": "计数",
+    "double": "双倍",
+    "increment": "增加",
+    "decrement": "减少",
+    "reset": "重置"
+  },
+  "query": {
+    "title": "数据请求",
+    "description": "使用 @tanstack/vue-query 请求一个模拟的异步接口。",
+    "loading": "加载中…",
+    "error": "加载失败。",
+    "retry": "重试",
+    "refetch": "重新请求"
+  },
+  "settings": {
+    "title": "设置",
+    "description": "主题与语言偏好设置。",
+    "theme": "主题",
+    "language": "语言",
+    "languageDisabled": "国际化已在 src/config/i18n.config.ts 中关闭 —— 当前应用固定使用单一语言。",
+    "notifications": "邮件通知",
+    "notificationsDescription": "仅作为 Switch 组件演示,未接入任何逻辑。"
+  },
+  "components": {
+    "title": "组件",
+    "description": "展示脚手架中已安装的 shadcn-vue 组件。",
+    "buttons": "按钮",
+    "formControls": "表单控件",
+    "name": "姓名",
+    "namePlaceholder": "王小明",
+    "framework": "框架",
+    "airplaneMode": "飞行模式",
+    "tabs": "标签页",
+    "tabAccount": "账户",
+    "tabPassword": "密码",
+    "tabAccountText": "账户设置内容。",
+    "tabPasswordText": "密码设置内容。",
+    "dialog": {
+      "trigger": "打开对话框",
+      "title": "编辑资料",
+      "description": "这是一个基于 Reka UI 构建的 shadcn-vue Dialog。",
+      "confirm": "保存",
+      "cancel": "取消"
+    }
+  },
+  "mobile": {
+    "viewDesktop": "查看桌面版",
+    "viewMobile": "查看移动版",
+    "tabHome": "首页",
+    "tabFeed": "动态",
+    "tabSettings": "设置",
+    "home": {
+      "title": "移动端首页",
+      "subtitle": "该路由子树完全位于 /m 下,与桌面端页面独立开发。"
+    },
+    "feed": {
+      "title": "动态",
+      "counterTab": "计数器",
+      "queryTab": "数据请求"
+    }
+  }
+}

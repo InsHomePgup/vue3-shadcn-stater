@@ -1,0 +1,116 @@
+{
+  "app": {
+    "name": "Vue3 Shadcn Stater"
+  },
+  "nav": {
+    "home": "Home",
+    "components": "Components",
+    "counter": "Counter",
+    "query": "Query",
+    "settings": "Settings"
+  },
+  "theme": {
+    "toggle": "Toggle theme",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "locale": {
+    "switch": "Switch language"
+  },
+  "home": {
+    "title": "Vue 3 + shadcn-vue Starter",
+    "subtitle": "A batteries-included scaffold with dark mode, configurable i18n, an independent mobile route tree, and demo pages for every core dependency.",
+    "viewMobile": "View mobile experience",
+    "features": {
+      "theme": {
+        "title": "Dark / Light mode",
+        "description": "Class-based theming via VueUse's useColorMode, synced to the shadcn CSS variables."
+      },
+      "i18n": {
+        "title": "Configurable i18n",
+        "description": "One flag pins the whole app to a single locale, or enables the language switcher."
+      },
+      "mobile": {
+        "title": "Independent mobile routes",
+        "description": "A dedicated /m route tree with its own layout, auto-selected by device."
+      },
+      "store": {
+        "title": "Pinia store",
+        "description": "A minimal counter store demonstrating state, getters and actions."
+      },
+      "query": {
+        "title": "TanStack Query",
+        "description": "Async data fetching with loading, error and refetch states."
+      },
+      "components": {
+        "title": "shadcn-vue components",
+        "description": "A kitchen sink of the UI primitives installed in this scaffold."
+      }
+    }
+  },
+  "counter": {
+    "title": "Counter",
+    "description": "A minimal Pinia store — state, a computed getter, and actions.",
+    "count": "Count",
+    "double": "Double",
+    "increment": "Increment",
+    "decrement": "Decrement",
+    "reset": "Reset"
+  },
+  "query": {
+    "title": "Query",
+    "description": "@tanstack/vue-query fetching a mocked async endpoint.",
+    "loading": "Loading posts…",
+    "error": "Failed to load posts.",
+    "retry": "Retry",
+    "refetch": "Refetch"
+  },
+  "settings": {
+    "title": "Settings",
+    "description": "Theme and language preferences.",
+    "theme": "Theme",
+    "language": "Language",
+    "languageDisabled": "i18n is disabled in src/config/i18n.config.ts — the app is pinned to a single locale.",
+    "notifications": "Email notifications",
+    "notificationsDescription": "Just a Switch component demo — not wired to anything."
+  },
+  "components": {
+    "title": "Components",
+    "description": "A kitchen sink of the shadcn-vue components installed in this scaffold.",
+    "buttons": "Buttons",
+    "formControls": "Form controls",
+    "name": "Name",
+    "namePlaceholder": "Ada Lovelace",
+    "framework": "Framework",
+    "airplaneMode": "Airplane mode",
+    "tabs": "Tabs",
+    "tabAccount": "Account",
+    "tabPassword": "Password",
+    "tabAccountText": "Account settings go here.",
+    "tabPasswordText": "Password settings go here.",
+    "dialog": {
+      "trigger": "Open dialog",
+      "title": "Edit profile",
+      "description": "This is a shadcn-vue Dialog built on Reka UI.",
+      "confirm": "Save",
+      "cancel": "Cancel"
+    }
+  },
+  "mobile": {
+    "viewDesktop": "View desktop site",
+    "viewMobile": "View mobile site",
+    "tabHome": "Home",
+    "tabFeed": "Feed",
+    "tabSettings": "Settings",
+    "home": {
+      "title": "Mobile home",
+      "subtitle": "This route tree lives entirely under /m and is developed independently from the desktop pages."
+    },
+    "feed": {
+      "title": "Feed",
+      "counterTab": "Counter",
+      "queryTab": "Query"
+    }
+  }
+}
